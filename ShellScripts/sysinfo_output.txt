@@ -1,0 +1,17 @@
+================================
+SYSTEM INFORMATION REPORT
+================================
+Name: Mohak
+Roll Number: 2601730028
+Date: Sun Nov 29 06:49:08 PM UTC 2026
+CPU Model: Apple aarch64 virtual CPU
+Number of Cores: 5
+Memory: Total: 2.5Gi | Used: 1.8Gi
+--------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+   2692 gnome-shell      3.3
+   6209 ptyxis           0.7
+    594 systemd-oomd     0.0
+--------------------------------
+Report generated successfully.
