@@ -58,3 +58,23 @@ LinkedIn: https://www.linkedin.com/in/themohaksharma
 Mohak
 B.Tech CSE (AI & ML)
 K.R. Mangalam University
+
+## Screenshots and Evidence
+
+### Q1 — Linux Commands
+- [System Information and Commands](Screenshots/q1_commands.png)
+- [Linux Git Commit](Screenshots/q1_git_commit.png)
+
+### Q2 — Shell Scripting
+- [System Information Script](Screenshots/q2_sysinfo.png)
+- [Backup Demonstration](Screenshots/backup_demo.png)
+
+### Q3 — API Interaction
+- [API Fetching and jq Results](Screenshots/q3_api.png)
+
+### Q4 — Developer Portfolio
+- [GitHub Profile](Screenshots/github_profile.png)
+- [LinkedIn Profile](Screenshots/linkedin_profile.png)
+
+### GitHub Pages
+- [Live Portfolio Website](https://themohaksharma.github.io/DeveloperPortfolio/)
