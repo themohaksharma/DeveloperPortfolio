@@ -3,7 +3,6 @@ live website : https://themohaksharma.github.io/DeveloperPortfolio/
 
 
 
-
 # Mohak - Developer Ecosystem Portfolio
 
 
